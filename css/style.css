@@ -1,0 +1,209 @@
+/* @import url(//fonts.googleapis.com/css?family=Montserrat:300,400,500);
+.team3 {
+font-family: "Montserrat", sans-serif;
+color: #8d97ad;
+
+font-weight: 300;
+}
+
+.team3 h1,
+.team3 h2,
+.team3 h3,
+.team3 h4,
+.team3 h5,
+.team3 h6 {
+color: #3e4555;
+}
+
+.team3 .font-weight-medium {
+font-weight: 500;
+}
+
+.team3 .bg-light {
+background-color: #f4f8fa !important;
+}
+
+.team3 .subtitle {
+color: #8d97ad;
+line-height: 24px;
+font-size: 13px;
+} */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* header {
+    background-image: url(../bg-hero.jpg);
+    background-repeat: no-repeat;
+    height: 100vh;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+
+header::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+}
+
+.content {
+    position: relative;
+    z-index: 2;
+    color: white;
+}
+
+
+h2,
+p {
+    color: white;
+}
+
+select {
+    border: none;
+    background-color: transparent;
+    color: white;
+}
+
+select option {
+    color: black;
+}
+
+header img {
+    width: 100%;
+    margin-bottom: 110px;
+    position: relative;
+    z-index: 435;
+    animation: imgrotate 50s linear infinite;
+
+}
+
+.card i,
+p,
+h4 {
+    margin-top: 38px;
+    margin-left: 20px;
+}
+
+.card i:hover {
+    color: white;
+}
+
+.card:hover {
+    background-color: #fea116;
+    color: white;
+}
+
+.nav-link:hover {
+    color: #fea116;
+}
+
+@keyframes imgrotate {
+    100% {
+        transform: rotate(360deg);
+    }
+} */
+header {
+    background-color: rgb(13, 110, 253);
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 100vh;
+    background-position: center;
+    background-size: cover;
+    /* فعلناها */
+}
+
+.title {
+    padding: 100px;
+    color: white;
+}
+
+.title h2 {
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.title p {
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+.btn-light {
+    margin-top: 30px;
+    padding: 10px 25px;
+    font-weight: bold;
+}
+
+.icon-col {
+    display: flex;
+    align-items: center;
+    color: white;
+
+}
+.cards {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    padding: 20px;
+    flex: 1;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+.card img , h5 ,h3 ,h6 , a {
+    margin-top: 20px;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.card h5 {
+    color: #6c757d;
+    margin-bottom: 5px;
+}
+
+.card h3 {
+    color: #007bff;
+    margin-bottom: 10px;
+}
+
+.card h6 {
+    color: #333;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.card a {
+    text-decoration: none;
+    color: #007bff;
+    font-weight: 500;
+}
+footer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100px;
+    text-align: center;
+}

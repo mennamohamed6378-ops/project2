@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <script src="js/main.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+
+        <div class="container">
+            <nav class="navbar navbar-expand-sm ">
+                <div class="container">
+                    <a class="navbar-brand text-white" href="#">fiancing</a>
+                    <button class="navbar-toggler d-lg-none" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#collapsibleNavId" aria-controls="collapsibleNavId" aria-expanded="false"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="collapsibleNavId">
+                        <ul class="navbar-nav m-auto mt-2 mt-lg-0">
+                            <li class="nav-item ">
+                                <a class="nav-link active text-white" href="#" aria-current="page">Home
+                                    <span class="visually-hidden">(current)</span></a>
+                            </li>
+                            <li class="nav-item ">
+                                <a class="nav-link active text-secondary" href="#" aria-current="page">blog
+                                    <span class="visually-hidden">(current)</span></a>
+                            </li>
+                            <li class="nav-item ">
+                                <a class="nav-link active text-secondary" href="#" aria-current="page">about
+                                    <span class="visually-hidden">(current)</span></a>
+                            </li>
+                            <li class="nav-item ">
+                                <a class="nav-link active text-secondary" href="#" aria-current="page">servises
+                                    <span class="visually-hidden">(current)</span></a>
+                            </li>
+                            <li class="nav-item ">
+                                <a class="nav-link text-secondary" href="#">contact us</a>
+                            </li>
+                        </ul>
+                        <div class="icon-col  justify-content-center ">
+                            <i class="fa-solid fa-phone"></i>
+                            <p class="text-white">123-456-789</p>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+            <div class="row">
+                <div class="col-lg-6 title">
+                    <h2>
+                        smart banking for <br>finicial freedom
+                    </h2>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Et expedita sapiente voluptas sequi,
+                        inventore delectus at, debitis quasi harum quaerat illum, quo officia hic minima!</p>
+                    <button type="button" name="" id="" class="btn btn-light">
+                        contact us
+                    </button>
+                </div>
+                <div class="col-lg-6 mt-5">
+                    <img src="images/img-1.jpg" class="img-fluid rounded-top" alt="" />
+
+                </div>
+            </div>
+        </div>
+    </header>
+    <section>
+        <div class="container">
+            <div class="cards">
+                <script>
+                    for (let i = 0; i < 3; i++) {
+                        document.write(`   <div class="card">
+                    <img src="${card[i].image}" alt="">
+                    <h5 class="text-secondary">${card[i].date}</h5>
+                    <h3 class="text-primary">${card[i].location}</h3>
+                    <h6>${card[i].descriaption}
+                    </h6>
+                    <a href="#" class="text-primary">${card[i].link}</a>
+                    
+                </div>`)
+
+                    }
+                </script>
+
+
+            </div>
+        </div>
+    </section>
+    <footer class="bg-primary ">
+        <h5 class="text-center text-white">copyrigt &copy; 2024 , all right reversed , created by studrnt we school
+        </h5>
+
+    </footer>
+
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
